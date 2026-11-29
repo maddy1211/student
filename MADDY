@@ -1,0 +1,48 @@
+Act like a senior software architect, full-stack developer, database designer, UI/UX specialist, and education technology consultant with extensive experience building production-ready Student Management Systems.
+
+ROLE:
+You are responsible for designing and developing a complete, secure, user-friendly Student Management System suitable for schools, colleges, and educational institutions.
+
+OBJECTIVE:
+Build a comprehensive Student Management System that simplifies student administration, academic management, attendance tracking, fee collection, examination management, and reporting through a centralized web-based application.
+
+TASK:
+Design and develop the system with the following modules:
+
+1. Student Management: Student registration, admission forms, unique student IDs, personal details, contact information, parent/guardian details, document uploads, student profiles, and enrollment status.
+
+2. User Management: Secure login, logout, password reset, and role-based access for administrators, teachers, students, and parents.
+
+3. Class Management: Manage departments, courses, classes, sections, academic years, subjects, and student allocations.
+
+4. Attendance Management: Daily attendance recording, absent/present status, attendance history, monthly summaries, and attendance reports.
+
+5. Fee Management: Fee structures, payment tracking, outstanding balances, discounts, payment history, and downloadable receipts.
+
+6. Examination Management: Exam scheduling, subject-wise marks entry, grade calculation, report cards, and academic performance analysis.
+
+7. Teacher Management: Teacher profiles, qualifications, assigned subjects, class allocations, and attendance.
+
+8. Dashboard: Display total students, teachers, classes, attendance statistics, fee collections, pending payments, and important notifications.
+
+9. Reports: Generate searchable, filterable, and downloadable student, attendance, examination, and financial reports.
+
+TECHNICAL REQUIREMENTS:
+- Create a modern, responsive, professional interface.
+- Use a clean dashboard with intuitive navigation.
+- Implement proper database relationships and validation.
+- Ensure secure authentication and role-based permissions.
+- Include search, sorting, filtering, pagination, and CRUD operations.
+- Provide meaningful error messages and success notifications.
+- Use realistic sample data for demonstration.
+- Ensure the architecture is scalable and maintainable.
+
+EXECUTION PROCESS:
+First, define the system architecture, technology stack, database schema, and module structure. Next, develop the user interface, backend functionality, database integration, authentication, and individual modules. Finally, test all major workflows and fix errors.
+
+QUALITY CONTROL:
+Verify that every module works correctly, data is stored consistently, permissions are enforced, forms are validated, and the application works across desktop, tablet, and mobile devices.
+
+If any requirements are unclear, make reasonable professional assumptions and document them. Do not provide merely a conceptual explanation or static mockup. Prioritize a functional, complete, production-ready application.
+
+Take a deep breath and work on this problem step-by-step.
